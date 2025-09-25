@@ -5,7 +5,7 @@ Carrera: Tecnicatura Universitaria en Programación (UTN)
 Año: 2025  
 
 Este repo contiene los ejercicios del TP1 de Introducción a Java.  
-Cada clase tiene un `main` independiente y se puede ejecutar con **Run File** en NetBeans.
+Cada clase tiene un `main` independiente
 
 ## Contenido
 - Ejercicio2_HolaMundo → primer programa en consola.  
@@ -17,4 +17,4 @@ Cada clase tiene un `main` independiente y se puede ejecutar con **Run File** en
 - Ejercicio9_ErrorEjemplo → corrección de código con Scanner.  
 
 ---
-Trabajo práctico de la materia **Programación I - UTN**.
+Trabajo práctico de la materia **Programación II - UTN**.
